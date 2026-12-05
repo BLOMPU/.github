@@ -43,6 +43,9 @@ jobs:
             - stored-data format or path changes without a migration;
             - request-rate rules (ADR-016) broken;
             - hard-coded colours or fonts instead of brand tokens; RTL breakage;
+            - store-build risks: a new permission, entitlement, background mode or data-collecting SDK,
+              self-update or external payment links reachable in a store channel, or suggested add-ons,
+              without the `store-review` label (see docs/STORE_RELEASE_AR.md in BLOMPU/.github);
             - missing tests for changed logic;
             - an empty or incomplete Evidence, Other platforms, or AI Disclosure section.
 
