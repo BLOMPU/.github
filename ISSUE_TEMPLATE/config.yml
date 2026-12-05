@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "💬 أسئلة ونقاشات / Questions and discussions"
+    url: https://github.com/BLOMPU/BLOMPU/discussions
+    about: "للأسئلة العامة والأفكار غير المكتملة. / For general questions and early ideas."
+  - name: "🔒 ثغرة أمنية / Security vulnerability"
+    url: https://github.com/BLOMPU/.github/blob/main/SECURITY.md
+    about: "لا تفتح بلاغًا عامًا لثغرة أمنية. / Do not open a public issue for a vulnerability."

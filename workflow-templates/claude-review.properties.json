@@ -1,0 +1,6 @@
+{
+  "name": "Claude review",
+  "description": "Adversarial Claude review of every pull request against AGENTS.md.",
+  "iconName": "octicon code-review",
+  "categories": ["Automation"]
+}

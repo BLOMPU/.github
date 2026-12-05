@@ -1,0 +1,50 @@
+name: "✨ اقتراح ميزة / Feature request"
+description: "فكرة جديدة أو تحسين / A new idea or improvement"
+title: "[Feature] "
+labels: ["type:feature", "status:needs-triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: "ما المشكلة التي تحلها؟ / What problem does it solve?"
+      description: "ابدأ بالمشكلة وليس بالحل. / Start from the problem, not the solution."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "الحل المقترح / Proposed solution"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platforms
+    attributes:
+      label: "المنصات / Platforms"
+      multiple: true
+      options:
+        - "كل المنصات / All"
+        - Windows
+        - macOS
+        - Linux
+        - Android
+        - Android TV / Google TV
+        - iOS / iPadOS
+        - Apple TV (tvOS)
+        - Web
+        - Samsung TV (Tizen)
+        - LG TV (webOS)
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "بدائل فكرت فيها / Alternatives considered"
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: "معلومات إضافية / Additional context"
+      description: "صور أو تصاميم أو أمثلة من تطبيقات أخرى. / Mock-ups, screenshots or examples."

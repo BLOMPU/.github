@@ -1,0 +1,50 @@
+name: "✅ مهمة تحقق 1.0 / 1.0 validation task"
+description: "حالات اختبار يدوية لميزة على منصة واحدة. للمالك والمختبرين فقط. / Hand-test cases for one feature on one surface. Owner and testers only."
+title: "<Feature> — <Surface>"
+labels: ["validation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        هذا البلاغ سجلّ المختبرين. لا يعدّله أي وكيل ذكاء اصطناعي، ويمكنه فقط التعليق عليه.
+        This issue is the testers' record. Agents may comment on it but never edit it.
+
+  - type: input
+    id: feature
+    attributes:
+      label: "الميزة / Feature"
+      placeholder: "Continue watching"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: surface
+    attributes:
+      label: "المنصة / Surface"
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Android phone
+        - Android tablet
+        - Android TV
+        - iPhone
+        - iPad
+        - Apple TV
+        - Web
+        - Samsung TV (Tizen)
+        - LG TV (webOS)
+    validations:
+      required: true
+
+  - type: textarea
+    id: cases
+    attributes:
+      label: "الحالات / Cases"
+      description: "حالة لكل بند، بخطوات ونتيجة متوقعة. سجّل النتيجة والإصدار عند الاختبار. / One case per item with steps and expected result. Record result and build when tested."
+      value: |
+        - [ ] **C1** — <الخطوات> → <المتوقع> — النتيجة: — الإصدار:
+        - [ ] **C2** — <الخطوات> → <المتوقع> — النتيجة: — الإصدار:
+        - [ ] **C3** — <الخطوات> → <المتوقع> — النتيجة: — الإصدار:
+    validations:
+      required: true

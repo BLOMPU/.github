@@ -1,0 +1,6 @@
+{
+  "name": "Claude (@claude)",
+  "description": "Lets organization members start Claude by writing @claude.",
+  "iconName": "octicon comment-discussion",
+  "categories": ["Automation"]
+}

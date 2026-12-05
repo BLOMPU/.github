@@ -1,0 +1,65 @@
+name: "🤖 مهمة تنفيذ / Implementation task"
+description: "مواصفة جاهزة لينفذها الذكاء الاصطناعي أو مطوّر / A spec ready for AI or a developer to implement"
+title: "[Task] "
+labels: ["type:task", "status:needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        هذا القالب مكتوب ليُسلَّم مباشرة إلى Claude. عندما تكتمل المواصفة، ضع الوسم `status:ready-for-ai` واكتب تعليقًا يبدأ بـ `@claude`.
+        This template is written to be handed straight to Claude. When the spec is complete, add `status:ready-for-ai` and comment `@claude`.
+
+  - type: textarea
+    id: goal
+    attributes:
+      label: "الهدف / Goal"
+      description: "جملة أو جملتان: ما الذي سيصبح صحيحًا بعد إنجاز المهمة؟ / One or two sentences: what will be true when this is done?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: "السياق / Context"
+      description: "روابط ADR والبلاغات والملفات المعنية. / Links to ADRs, issues and relevant files."
+      placeholder: |
+        - ADR-014 (معمارية المشغل)
+        - desktop/mpv.mjs
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: "معايير القبول / Acceptance criteria"
+      description: "قائمة يمكن التحقق منها بندًا بندًا. / A checklist that can be verified item by item."
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: "خارج النطاق / Out of scope"
+      description: "ما لا يجب تغييره في هذه المهمة. / What must not change in this task."
+
+  - type: textarea
+    id: tests
+    attributes:
+      label: "خطة الاختبار / Test plan"
+      description: "الاختبارات الآلية المطلوبة وما يُفحص يدويًا. / Required automated tests and manual checks."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: size
+    attributes:
+      label: "الحجم التقديري / Estimated size"
+      options:
+        - "صغير: ملف أو ملفان / S: one or two files"
+        - "متوسط: عدة ملفات / M: several files"
+        - "كبير: يُقسَّم إلى مهام أصغر / L: split into smaller tasks"
+    validations:
+      required: true

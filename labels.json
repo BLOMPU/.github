@@ -1,0 +1,48 @@
+[
+  { "name": "type:bug",              "color": "d73a4a", "description": "Something does not work as expected" },
+  { "name": "type:feature",          "color": "a2eeef", "description": "New capability or improvement" },
+  { "name": "type:task",             "color": "1d76db", "description": "Implementation task with a written spec" },
+  { "name": "type:docs",             "color": "0075ca", "description": "Documentation or ADR" },
+  { "name": "type:chore",            "color": "cfd3d7", "description": "Maintenance, dependencies, tooling" },
+
+  { "name": "P0",                    "color": "b60205", "description": "Critical: app broken for many users, fix now" },
+  { "name": "P1",                    "color": "d93f0b", "description": "High: fix in the current milestone" },
+  { "name": "P2",                    "color": "fbca04", "description": "Normal: plan for a coming milestone" },
+  { "name": "P3",                    "color": "c2e0c6", "description": "Low: nice to have" },
+
+  { "name": "status:needs-triage",   "color": "ededed", "description": "New, not yet reviewed" },
+  { "name": "status:needs-info",     "color": "fef2c0", "description": "Waiting for details from the reporter" },
+  { "name": "status:ready-for-ai",   "color": "FF2E93", "description": "Spec complete, Claude can implement it" },
+  { "name": "status:in-review",      "color": "B8125F", "description": "Pull request open, waiting for review" },
+  { "name": "status:blocked",        "color": "000000", "description": "Blocked by another issue or decision" },
+
+  { "name": "platform:windows",      "color": "0b6fbf", "description": "Windows" },
+  { "name": "platform:macos",        "color": "5c5c5c", "description": "macOS" },
+  { "name": "platform:linux",        "color": "e6b800", "description": "Linux" },
+  { "name": "platform:android",      "color": "3ddc84", "description": "Android phones and tablets" },
+  { "name": "platform:android-tv",   "color": "2ba866", "description": "Android TV and Google TV" },
+  { "name": "platform:ios",          "color": "8e8e93", "description": "iOS and iPadOS" },
+  { "name": "platform:tvos",         "color": "6e6e73", "description": "Apple TV" },
+  { "name": "platform:web",          "color": "FF8A5B", "description": "Browser" },
+  { "name": "platform:tizen",        "color": "1428a0", "description": "Samsung TV (Tizen)" },
+  { "name": "platform:webos",        "color": "a50034", "description": "LG TV (webOS)" },
+
+  { "name": "area:playback",         "color": "f9d0c4", "description": "Player, codecs, seeking, HDR" },
+  { "name": "area:subtitles",        "color": "f9d0c4", "description": "Subtitles and timing" },
+  { "name": "area:library",          "color": "f9d0c4", "description": "Library, continue watching, progress" },
+  { "name": "area:account-sync",     "color": "f9d0c4", "description": "Stremio sign-in and sync" },
+  { "name": "area:addons",           "color": "f9d0c4", "description": "Add-ons and stream sources" },
+  { "name": "area:ui",               "color": "f9d0c4", "description": "Interface and design" },
+  { "name": "area:i18n-rtl",         "color": "f9d0c4", "description": "Arabic, translations, right-to-left" },
+  { "name": "area:installer",        "color": "f9d0c4", "description": "Install, update, packaging" },
+  { "name": "area:performance",      "color": "f9d0c4", "description": "Speed, memory, battery" },
+  { "name": "area:security",         "color": "f9d0c4", "description": "Sessions, secrets, safe requests" },
+
+  { "name": "parity",                "color": "FF8A5B", "description": "Bring a change from another BLOMPU app to this one" },
+  { "name": "validation",            "color": "0e8a16", "description": "1.0 hand-test record; agents comment, never edit" },
+  { "name": "accepted",              "color": "0e8a16", "description": "Owner approved this feature for implementation" },
+  { "name": "evidence-not-needed",   "color": "ededed", "description": "Owner waives the Evidence check for this pull request" },
+
+  { "name": "ai:generated",          "color": "F4F1F8", "description": "Pull request written by Claude" },
+  { "name": "good first issue",      "color": "7057ff", "description": "Small and well defined" }
+]

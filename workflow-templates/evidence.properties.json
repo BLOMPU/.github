@@ -1,0 +1,6 @@
+{
+  "name": "Evidence check",
+  "description": "Blocks merging until the Evidence section of the pull request is filled in.",
+  "iconName": "octicon checklist",
+  "categories": ["Automation"]
+}

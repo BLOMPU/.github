@@ -1,0 +1,130 @@
+name: "🐞 بلاغ خطأ / Bug report"
+description: "شيء لا يعمل كما يجب في BLOMPU / Something in BLOMPU does not work as expected"
+title: "[Bug] "
+labels: ["type:bug", "status:needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        شكرًا لبلاغك. كلما كانت التفاصيل أدق، كان إصلاح الخطأ أسرع.
+        Thanks for reporting. The more precise the details, the faster the fix.
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "المنصة / Platform"
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Android
+        - Android TV / Google TV
+        - iOS / iPadOS
+        - Apple TV (tvOS)
+        - Web
+        - Samsung TV (Tizen)
+        - LG TV (webOS)
+        - "أخرى / Other"
+    validations:
+      required: true
+
+  - type: input
+    id: app-version
+    attributes:
+      label: "إصدار BLOMPU / App version"
+      description: "من شاشة الإعدادات أو حول التطبيق / From Settings or About"
+      placeholder: "0.3.0-beta.1"
+    validations:
+      required: true
+
+  - type: input
+    id: os-version
+    attributes:
+      label: "نظام التشغيل والجهاز / OS and device"
+      placeholder: "Windows 11 24H2 — Dell XPS 15 / Samsung QN90 2023 / Pixel 8"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: "الجزء المتأثر / Affected area"
+      options:
+        - "التشغيل / Playback"
+        - "الترجمة / Subtitles"
+        - "الصوت / Audio"
+        - "المكتبة والتقدم / Library and progress"
+        - "الحساب والمزامنة / Account and sync"
+        - "الإضافات والمصادر / Add-ons and sources"
+        - "الواجهة / UI"
+        - "العربية والاتجاه من اليمين / Arabic and RTL"
+        - "التثبيت والتحديث / Install and update"
+        - "الأداء / Performance"
+        - "أخرى / Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: "ماذا حدث؟ / What happened?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "خطوات إعادة الخطأ / Steps to reproduce"
+      placeholder: |
+        1. افتح ...
+        2. اختر ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "ما المتوقع؟ / Expected behaviour"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: "كم مرة يحدث؟ / How often?"
+      options:
+        - "دائمًا / Always"
+        - "أحيانًا / Sometimes"
+        - "مرة واحدة / Once"
+    validations:
+      required: true
+
+  - type: textarea
+    id: media
+    attributes:
+      label: "تفاصيل المحتوى / Media details"
+      description: "نوع المصدر وصيغة الملف والدقة والترجمة إن كانت معروفة. لا تضع روابط خاصة أو بيانات حساب. / Source type, container, resolution, subtitle format if known. No private links or account data."
+      placeholder: "MKV — HEVC 10-bit — 4K HDR — SRT Arabic"
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "السجلات / Logs"
+      description: "احذف أي رموز دخول أو روابط خاصة قبل اللصق. / Remove tokens and private URLs before pasting."
+      render: shell
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "صور أو فيديو / Screenshots or video"
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "تأكيد / Confirm"
+      options:
+        - label: "بحثت في البلاغات المفتوحة ولم أجد بلاغًا مشابهًا / I searched open issues and found no duplicate"
+          required: true
+        - label: "حذفت أي بيانات حساب أو كلمات مرور من البلاغ / I removed any account data or passwords"
+          required: true

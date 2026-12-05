@@ -1,0 +1,58 @@
+# Fails a pull request whose Evidence section is still empty, as AGENTS.md requires.
+# Called by evidence.yml in every BLOMPU repository. The owner waives it with the
+# evidence-not-needed label. Dependabot pull requests pass automatically.
+name: Reusable evidence check
+
+on:
+  workflow_call:
+
+permissions: {}
+
+jobs:
+  evidence:
+    name: Evidence
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pull-requests: read
+    steps:
+      - name: Check the Evidence section
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          WAIVED: ${{ contains(github.event.pull_request.labels.*.name, 'evidence-not-needed') }}
+        shell: python
+        run: |
+          import os, re, sys
+
+          if os.environ["WAIVED"] == "true":
+              print("Waived by the evidence-not-needed label.")
+              sys.exit(0)
+          if os.environ["PR_AUTHOR"] == "dependabot[bot]":
+              print("Dependabot pull request: no evidence needed.")
+              sys.exit(0)
+
+          body = os.environ.get("PR_BODY") or ""
+          body = re.sub(r"<!--.*?-->", "", body, flags=re.S)
+
+          match = re.search(r"^##[^\n]*Evidence[^\n]*\n(.*?)(?=^## |\Z)", body, flags=re.S | re.M)
+          if not match:
+              print("::error::The pull request has no Evidence section. Use the pull request template.")
+              sys.exit(1)
+
+          section = match.group(1)
+          has_media = bool(re.search(r"!\[[^\]]*\]\([^)]+\)|<img\s|<video\s|https?://\S+", section))
+
+          text = re.sub(r"^\s*\|[\s\-|:]*\|\s*$", "", section, flags=re.M)   # empty table rows
+          text = re.sub(r"\|[^|\n]*(Before|After)[^|\n]*", "", text)        # table header cells
+          text = re.sub(r"^.*Device and build:\s*$", "", text, flags=re.M)  # empty label line
+          text = re.sub(r"[|\s\-:]", "", text)
+
+          if has_media or len(text) >= 40:
+              print("Evidence section is filled in.")
+              sys.exit(0)
+
+          print("::error::The Evidence section is empty. Add before-and-after captures (LTR and RTL) "
+                "for a visible change, or the steps, commit and test output for a change nobody sees. "
+                "The owner can waive this with the evidence-not-needed label.")
+          sys.exit(1)

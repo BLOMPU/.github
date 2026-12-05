@@ -1,0 +1,15 @@
+# Blocks merging until the pull request's Evidence section is filled in (see AGENTS.md).
+# The job lives in BLOMPU/.github (reusable-evidence.yml).
+name: Evidence
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened, labeled, unlabeled, ready_for_review]
+
+permissions: {}
+
+jobs:
+  evidence:
+    permissions:
+      pull-requests: read
+    uses: BLOMPU/.github/.github/workflows/reusable-evidence.yml@main
