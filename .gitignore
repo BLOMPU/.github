@@ -1,0 +1,28 @@
+# Secrets and signing material. Never commit these: keys live in GitHub Secrets or a local
+# .env outside git (docs/STORE_RELEASE_AR.md in BLOMPU/.github).
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.snk
+*.cer
+*.crt
+*.spc
+*.jks
+*.keystore
+keystore.properties
+*.mobileprovision
+*.provisionprofile
+*.certSigningRequest
+*service-account*.json
+.sentryclirc
+sentry.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini

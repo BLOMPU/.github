@@ -22,6 +22,6 @@ jobs:
       issues: write
       id-token: write
       actions: read
-    uses: BLOMPU/.github/.github/workflows/reusable-claude.yml@main
+    uses: BLOMPU/.github/.github/workflows/reusable-claude.yml@17c9cc4ca87f6929bc3d9ef7c0b587de93e7394c # main 2026-12-05
     secrets:
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}

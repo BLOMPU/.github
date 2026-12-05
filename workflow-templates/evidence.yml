@@ -12,4 +12,4 @@ jobs:
   evidence:
     permissions:
       pull-requests: read
-    uses: BLOMPU/.github/.github/workflows/reusable-evidence.yml@main
+    uses: BLOMPU/.github/.github/workflows/reusable-evidence.yml@17c9cc4ca87f6929bc3d9ef7c0b587de93e7394c # main 2026-12-05
