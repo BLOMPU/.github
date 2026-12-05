@@ -10,6 +10,7 @@
 | `.github/.github/workflows/` | ثلاث Workflows مركزية تستدعيها كل المستودعات: Claude، ومراجعة Claude العدائية، وفحص Evidence |
 | كل مستودع منصة | `AGENTS.md` (تعليمات كل الوكلاء)، و`CLAUDE.md` (يشير إليه)، و`.github/workflows/` (ملفات صغيرة تستدعي الـWorkflows المركزية) |
 | `BLOMPU-Desktop` فقط | `.github/workflows/ci.yml`: اختبارات وبناء على Windows |
+| `docs/STORE_RELEASE_AR.md` | دليل بناء التطبيقات ونشرها في المتاجر دون رفض (مستفاد من Plezy) |
 
 > قوالب البلاغات وقالب Pull Request في مستودع `.github` تُطبَّق تلقائيًا على كل مستودع لا يملك قوالبه الخاصة. وكل Actions مثبّتة على بصمة الإصدار (SHA)، لا على رقمه، للحماية من اختراق سلسلة التوريد.
 

@@ -41,6 +41,7 @@
   { "name": "parity",                "color": "FF8A5B", "description": "Bring a change from another BLOMPU app to this one" },
   { "name": "validation",            "color": "0e8a16", "description": "1.0 hand-test record; agents comment, never edit" },
   { "name": "accepted",              "color": "0e8a16", "description": "Owner approved this feature for implementation" },
+  { "name": "store-review",          "color": "FF2E93", "description": "Touches permissions, SDKs, signing, updates or store listing" },
   { "name": "evidence-not-needed",   "color": "ededed", "description": "Owner waives the Evidence check for this pull request" },
 
   { "name": "ai:generated",          "color": "F4F1F8", "description": "Pull request written by Claude" },

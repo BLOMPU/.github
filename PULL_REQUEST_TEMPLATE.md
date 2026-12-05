@@ -47,6 +47,7 @@ Other platforms: Desktop N/A (reason); Android BLOMPU/BLOMPU-Android#NNN; Apple 
 - [ ] يلتزم بقرارات ADR، أو يضيف ADR جديدًا / Follows the ADRs, or adds a new one
 - [ ] لا أسرار ولا رموز ولا بيانات حساب / No secrets, tokens or account data
 - [ ] نصوص الواجهة الجديدة بالعربية والإنجليزية / New UI strings in Arabic and English
+- [ ] لا صلاحية أو SDK أو رابط دفع أو تحديث ذاتي جديد في نسخ المتاجر، أو وُضع الوسم `store-review` / No new permission, SDK, payment link or self-update in store builds, or labelled `store-review`
 
 ## الإفصاح عن الذكاء الاصطناعي / AI Disclosure
 
